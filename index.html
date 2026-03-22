@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Argentina Card Battle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🇦🇷 Argentina Card Battle</h1>
+
+<div class="score">
+  <p>Jugador: <span id="player-score">0</span></p>
+  <p>CPU: <span id="cpu-score">0</span></p>
+</div>
+
+<div class="vs">VS</div>
+
+<div class="game">
+
+  <div class="card" id="player-card">
+    <div class="card-inner">
+      <div class="card-front"></div>
+      <div class="card-back"></div>
+    </div>
+  </div>
+
+  <div class="card" id="cpu-card">
+    <div class="card-inner">
+      <div class="card-front"></div>
+      <div class="card-back"></div>
+    </div>
+  </div>
+
+</div>
+
+<h2 id="result">¡Presiona Jugar!</h2>
+
+<button id="play-btn">Jugar</button>
+<button id="reset-btn">Reset</button>
+
+<script src="script.js"></script>
+</body>
+</html>
